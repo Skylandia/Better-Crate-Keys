@@ -225,6 +225,43 @@
           "type": "minecraft:model",
           "model": "item/ad_crate_key"
         }
+      },
+      {
+        "when": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Christmas Crate Key",
+                "color": "#c33149",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "italic": false,
+            "extra": [
+              {
+                "text": "Christmas Crate Key",
+                "color": "#c33149",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/xmas_crate_key"
+        }
       }
     ],
     "fallback": {
