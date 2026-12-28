@@ -6,18 +6,9 @@
     "cases": [
       {
         "when": {
-          "text": "",
-          "extra": [
-            {
-              "text": "Voter Key",
-              "color": "green",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
+          "text": "Voter Key",
+          "color": "green",
+          "italic": false
         },
         "model": {
           "type": "minecraft:model",
@@ -26,18 +17,9 @@
       },
 	  {
         "when": {
-          "text": "",
-          "extra": [
-            {
-              "text": "Common Key",
-              "color": "yellow",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
+          "text": "Common Key",
+          "color": "yellow",
+          "italic": false
         },
         "model": {
           "type": "minecraft:model",
@@ -46,18 +28,9 @@
       },
 	  {
         "when": {
-          "text": "",
-          "extra": [
-            {
-              "text": "Rare Key",
-              "color": "red",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
+          "text": "Rare Key",
+          "color": "red",
+          "italic": false
         },
         "model": {
           "type": "minecraft:model",
@@ -66,18 +39,9 @@
       },
 	  {
         "when": {
-          "text": "",
-          "extra": [
-            {
-              "text": "Epic Key",
-              "color": "light_purple",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
+          "text": "Epic Key",
+          "color": "light_purple",
+          "italic": false
         },
         "model": {
           "type": "minecraft:model",
@@ -86,18 +50,9 @@
       },
 	  {
         "when": {
-          "text": "",
-          "extra": [
-            {
-              "text": "Legendary Key",
-              "color": "aqua",
-              "bold": false,
-              "italic": false,
-              "underlined": false,
-              "strikethrough": false,
-              "obfuscated": false
-            }
-          ]
+          "text": "Legendary Key",
+          "color": "aqua",
+          "italic": false
         },
         "model": {
           "type": "minecraft:model",
